@@ -578,8 +578,8 @@
 }
 %    \end{macrocode}
 % \changes{v0.11}{2026-03-13}{Move metadata setup to enddocument}
-% \changes{v0.12}{2026-07-06}{Move metadata setup to shipout/lastpage \issue{73}}}
-% \changes{v0.13}{2026-07-23}{Move metadata setup to pdfmeta/xmp \issue{74}}}
+% \changes{v0.12}{2026-07-06}{Move metadata setup to shipout/lastpage \issue{73}}
+% \changes{v0.13}{2026-07-23}{Move metadata setup to pdfmeta/xmp \issue{74}}
 % As the PDF metadata is written at the end of a document it's not necessary to select the type at beginning.
 %    \begin{macrocode}
 \hook_gput_code:nnn {pdfmeta/xmp} {zugferd/set-metadata} {
